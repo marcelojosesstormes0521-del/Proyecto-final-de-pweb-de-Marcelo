@@ -28,7 +28,7 @@ $rutaBase = '';
     <div class="container">
 
         <a class="navbar-brand fw-bold" href="<?= $rutaBase ?>/index.php">
-            <i class="bi bi-book-half"></i> BookManager
+            <i class="bi bi-book-half"></i> BookManager de Marcelo Storme
         </a>
 
         <button class="navbar-toggler" type="button"
